@@ -90,8 +90,8 @@ Database (e.g., MySQL, MariaDB)
 1. Clone the Repository
    Gunakan git untuk meng-clone proyek ini ke mesin lokal Anda.
 
-git clone [https://your-repository-url.git](https://your-repository-url.git)
-cd your-project-directory
+git clone [https://github.com/axelvalentprayogo/Tgs_Tekweb.git](https://github.com/axelvalentprayogo/Tgs_Tekweb.git)
+cd Tgs_Tekweb
 
 2. Install Dependencies
    Instal semua dependency PHP dan JavaScript yang dibutuhkan.
